@@ -1,5 +1,3 @@
-Welcome to the sci-hi wiki! Here you can find more information about our project!
-
 # Prototypes
 
 We have created several prototypes in paper form. They focus on the following 2 features:
