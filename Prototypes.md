@@ -6,7 +6,7 @@ We have created several prototypes in paper form. They focus on the following 2 
 1. Profile creation, on a mobile phone
 1. Content exploration, on an interactive panel
 
-The screens we have drawn can be see by clicking the following links:
+The screens we have drawn can be seen by clicking the following links:
 1. [Profile creation prototypes](https://drive.google.com/open?id=0B7oXfAsw2kY8V3V3NGwwLWE4LVU)
 1. [Content exploration prototypes](https://drive.google.com/open?id=0B7oXfAsw2kY8azNfMloxdlRaUGc)
 
